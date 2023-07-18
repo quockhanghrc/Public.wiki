@@ -9,7 +9,9 @@ Firstly, above process flow can describe how all things work:
 
 Step 1: Prepare your own Python script
 There are 2 basic components
+
 main.py - store all your code
+
 requirement.txt - store all necessary packages
 
 [function-source.zip](https://github.com/quockhanghrc/Public/files/12081433/function-source.zip)
