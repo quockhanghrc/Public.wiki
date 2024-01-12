@@ -1,1 +1,1 @@
-Welcome to the Public wiki!
+Welcome to myPublic wiki!
