@@ -19,16 +19,16 @@ The package hierarchy should be described as below:
 │   ├── preprocessing.py   
 │   ├── postprocessing.py   
 │   ├── predictor.py    
-│   └── main.py [*]  - contains Predictor class - describe data pipeline    
+│   └── main.py [] - contains Predictor class - describe data pipeline    
 ├── model/   
 │   ├── model.joblib   
 │   └── preprocessing.pkl   
 │   ├── postprocessing.pkl      
-├── Dockerfile [*]   
-├── requirements.txt  [*] - contains required packages   
+├── Dockerfile []  
+├── requirements.txt  [] - contains required packages   
 └── README.md       
 
-3 [*] are the most crucial components to model deployment. Others are optional.  
+3 [] are the most crucial components to model deployment. Others are optional.  
 
 # 2. Inputs
 
