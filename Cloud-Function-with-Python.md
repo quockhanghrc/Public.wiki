@@ -1,4 +1,4 @@
-This will be a straightforward guide on how to schedule Python script on GCP using Cloud Function.
+# This will be a straightforward guide on how to schedule Python script on GCP using Cloud Function.
 
 ![](https://miro.medium.com/v2/resize:fit:1400/1*M_hAvJZVNbKTy86VOlK4QA.png)
 
@@ -7,7 +7,7 @@ Firstly, above process flow can describe how all things work:
 2. Cloud Pub/Sub will consume and send trigger to Cloud Function
 3. Cloud Function will process as we scripted
 
-Step 1: Prepare your own Python script
+# Step 1: Prepare your own Python script
 There are 2 basic components
 
 main.py - store all your code
@@ -16,13 +16,13 @@ requirement.txt - store all necessary packages
 
 [function-source.zip](https://github.com/quockhanghrc/Public/files/12081433/function-source.zip)
 
-Step 2: Create a Pub/Sub topic
+# Step 2: Create a Pub/Sub topic
 Fill basic information as you desired
 
 <img width="368" alt="image" src="https://github.com/quockhanghrc/Public/assets/39180985/bb580cbf-358c-4abf-8cc5-8f50ed98d0fa">
 
 
-Step 3: Create a Cloud Function
+# Step 3: Create a Cloud Function
 Environment: Should be 1st gen
 For the Trigger, switch to Pub/Sub trigger instead of HTTP
 
@@ -38,7 +38,7 @@ Then click Deploy to deploy the Cloud Function. Later, you can use Testing tab t
 
 <img width="507" alt="image" src="https://github.com/quockhanghrc/Public/assets/39180985/344292fb-f572-4a30-9101-d449ce320592">
 
-Step 4: Create a Cloud Schedule
+# Step 4: Create a Cloud Schedule
 
 At first part, you can fill your own information. For the frequency, you can refer to [Crontab Guru](https://crontab.guru/) for best fit schedule
 
